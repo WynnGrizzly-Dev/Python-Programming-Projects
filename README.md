@@ -1,4 +1,4 @@
-# Python Practice Projects
+# Python Experiment Projects
 
 Seven small Python programs from my COMP423 programming practice. I used OpenAI Codex to support my learning and testing and to prepare this public collection.
 
